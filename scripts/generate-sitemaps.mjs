@@ -28,8 +28,10 @@ function scanPages(dir) {
       // Convert filesystem path to URL path
       let urlPath = relative(DIST, full)
         .replace(/\\/g, '/')
-        .replace(/\/index\.html$/, '/');
+        .replace(/(^|\/)index\.html$/, '$1');
       if (!urlPath.startsWith('/')) urlPath = '/' + urlPath;
+      // Never list the error page in a sitemap.
+      if (urlPath === '/404/') continue;
       pages.push(urlPath);
     }
   }
