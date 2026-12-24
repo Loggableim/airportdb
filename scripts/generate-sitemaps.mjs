@@ -45,10 +45,22 @@ function categorize(path) {
   return 'main';
 }
 
+// ── XML escaping ───────────────────────────────────────────────────
+// Slugs can contain characters like & that must be escaped, otherwise
+// the whole sitemap is invalid XML and Google rejects it (sitemap-blog.xml).
+function escapeXml(value) {
+  return value
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
 // ── Generate sitemap XML for a list of URLs ───────────────────────
 function buildSitemapXml(urls) {
   const entries = urls.map(u => `  <url>
-    <loc>${SITE}${u}</loc>
+    <loc>${escapeXml(SITE + u)}</loc>
     <changefreq>${getChangefreq(u)}</changefreq>
     <priority>${getPriority(u)}</priority>
   </url>`).join('\n');
@@ -116,7 +128,7 @@ for (const [category, urls] of Object.entries(groups)) {
 const now = new Date().toISOString();
 const indexEntries = sitemapIndexEntries.map(f =>
   `  <sitemap>
-    <loc>${SITE}/${f}</loc>
+    <loc>${escapeXml(`${SITE}/${f}`)}</loc>
     <lastmod>${now}</lastmod>
   </sitemap>`
 ).join('\n');
