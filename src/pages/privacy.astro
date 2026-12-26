@@ -1,0 +1,102 @@
+---
+import SiteNav from '../components/SiteNav.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+const pageTitle = 'Privacy Policy \u2013 World Airport Database';
+const pageDesc = 'Privacy policy of World Airport Database: what data is processed, Google AdSense and consent, and your rights.';
+const pageUrl = 'https://world-airport-database.com/privacy/';
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{pageTitle}</title>
+<meta name="description" content={pageDesc}>
+<meta name="robots" content="index, follow">
+<link rel="canonical" href={pageUrl}>
+<meta property="og:type" content="website">
+<meta property="og:title" content={pageTitle}>
+<meta property="og:description" content={pageDesc}>
+<meta property="og:url" content={pageUrl}>
+<meta property="og:site_name" content="World Airport Database">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content={pageTitle}>
+<meta name="twitter:description" content={pageDesc}>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Open Sans',Arial,Helvetica,sans-serif;background:#F4F7FA;color:#202c39;line-height:1.7;overflow-x:hidden}
+:root{--primary:#2ca4dc;--primary-dark:#1a7ab5;--navy:#0B1D3A;--bg-light:#F4F7FA;--bg-white:#FFFFFF;--text-dark:#202c39;--text-light:#5A6B7F;--border:#D4E0E8}
+a{color:#2ca4dc;text-decoration:none}a:hover{text-decoration:underline}
+.navbar{background:var(--navy);padding:14px 20px;border-bottom:4px solid var(--primary)}
+.navbar a{color:#ccdbe8;font-weight:600;font-size:15px}
+.navbar .wrap{max-width:1100px;margin:0 auto;display:flex;gap:20px;align-items:center}
+.navbar .logo{font-size:22px;font-weight:800;color:#fff!important;letter-spacing:-0.5px}
+.page-hero{background:var(--navy);padding:40px 20px;border-bottom:4px solid var(--primary)}
+.page-hero h1{max-width:1100px;margin:0 auto;font-size:28px;font-weight:800;color:#fff;letter-spacing:-1px}
+.page-hero .sub{max-width:1100px;margin:6px auto 0;font-size:14px;color:#8899aa}
+main{max-width:800px;margin:0 auto;padding:30px 20px;background:#fff;border-radius:6px;margin-top:-20px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+main h2{font-size:18px;color:#0B1D3A;margin-top:28px;margin-bottom:10px;border-bottom:2px solid #2ca4dc;padding-bottom:6px}
+main h3{font-size:15px;color:#202c39;margin-top:20px;margin-bottom:8px}
+main p{margin-bottom:12px;font-size:14px;color:#5A6B7F}
+main address{font-style:normal;background:#F0F6FC;padding:14px 18px;border-radius:6px;margin-bottom:16px;font-size:14px;color:#202c39;line-height:1.8}
+footer{background:var(--navy);color:#8899aa;padding:36px 0 24px;margin-top:40px;border-top:4px solid var(--primary);font-size:13px;text-align:center}
+footer a{color:var(--primary)}
+footer .footer-inner>*{margin-bottom:8px}
+@media(max-width:768px){
+  .page-hero h1{font-size:22px}
+  main{padding:20px 16px;margin-top:-12px}
+}
+</style>
+</head>
+<body>
+
+<SiteNav active="" />
+
+<div class="page-hero">
+  <h1>Privacy Policy</h1>
+  <div class="sub">How World Airport Database handles your data</div>
+</div>
+
+<main>
+  <h2>1. Controller</h2>
+  <address>
+    <strong>Dominik Rainer</strong><br>
+    Haller Stra\u00dfe 3<br>
+    6020 Innsbruck<br>
+    Austria
+  </address>
+  <p>E-Mail: <a href="mailto:rainer@dominik.in">rainer@dominik.in</a></p>
+
+  <h2>2. Visiting this website</h2>
+  <p>This website is a static information service. We do not operate user accounts, contact forms or newsletters, and we do not collect personal data through the website itself. The airport data shown comes from the open data project OurAirports (CC0) and contains no personal data.</p>
+
+  <h2>3. Hosting and server log files</h2>
+  <p>This website is delivered via Cloudflare Pages (Cloudflare, Inc.). When you access the site, Cloudflare automatically processes technical data that your browser transmits (IP address, date and time of the request, page accessed, referrer, browser type and operating system) in server log files. This processing is necessary to deliver the website securely and reliably (Art. 6 para. 1 lit. f GDPR). We do not combine these logs with other data sources.</p>
+
+  <h2>4. Cookies and consent</h2>
+  <p>By default, this website sets no cookies of its own. Your advertising consent choice is stored locally in your browser (localStorage and a first-party cookie named <em>wad-consent</em>, stored for 12 months) so that we can respect it on future visits. You can withdraw consent at any time with effect for the future by deleting cookies and site data for this domain in your browser settings, or by contacting us.</p>
+
+  <h2>5. Google AdSense (only with your consent)</h2>
+  <p>If you give your consent via our consent banner, we load Google AdSense, a service of Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. AdSense uses cookies and similar technologies (e.g. web beacons, identifiers) to display advertising \u2013 where you have agreed, also personalised advertising \u2013 and to measure its performance. In the process, data such as your IP address, device and browser information and interactions with ads may be processed by Google and shared with Google\u2019s advertising partners.</p>
+  <p>The legal basis is your consent (Art. 6 para. 1 lit. a GDPR). Without consent, the AdSense script is not loaded and no advertising cookies are set by us. How Google uses data from sites that use its services is described at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>. You can manage personalised advertising in Google\u2019s ad settings (<a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a>).</p>
+
+  <h2>6. External links and fonts</h2>
+  <p>Our pages link to external websites (e.g. OurAirports); their operators\u2019 privacy policies apply there. Web fonts are loaded from Google Fonts; your browser then transmits your IP address to Google. No other third-party content is embedded without consent.</p>
+
+  <h2>7. Your rights</h2>
+  <p>Under the GDPR you have the right to access, rectification, erasure, restriction of processing, data portability and objection, and the right to withdraw consent at any time. Contact us at <a href="mailto:rainer@dominik.in">rainer@dominik.in</a>. You also have the right to lodge a complaint with the Austrian data protection authority (Datenschutzbeh\u00f6rde, Barichgasse 40-42, 1030 Wien, <a href="https://www.dsb.gv.at" target="_blank" rel="noopener">dsb.gv.at</a>).</p>
+
+  <h2>8. Changes to this policy</h2>
+  <p>We update this policy when our processing changes, for example when new services are introduced.</p>
+
+  <p><em>Last updated: December 2026</em></p>
+</main>
+
+<SiteFooter />
+
+</body>
+</html>
