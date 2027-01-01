@@ -52,6 +52,13 @@ export async function onRequest(context) {
     url.protocol = "https:";
     return Response.redirect(url.toString(), 301);
   }
+  // Legacy country slug: countries.js once listed "Us Virgin Islands"
+  // (slug us-virgin-islands) while airport data uses "U.S. Virgin Islands"
+  // (slug u-s-virgin-islands). Redirect the old country URL permanently.
+  if (url.pathname === "/countries/us-virgin-islands" || url.pathname === "/countries/us-virgin-islands/") {
+    url.pathname = "/countries/u-s-virgin-islands/";
+    return Response.redirect(url.toString(), 301);
+  }
   const response = await context.next();
   const contentType = response.headers.get("content-type") || "";
   if (!contentType.includes("text/html")) return response;
