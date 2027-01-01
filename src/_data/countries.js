@@ -930,8 +930,8 @@ export default [
     "continent": "SA"
   },
   {
-    "slug": "us-virgin-islands",
-    "name": "Us Virgin Islands",
+    "slug": "u-s-virgin-islands",
+    "name": "U.S. Virgin Islands",
     "total": 5,
     "iata": 5,
     "large": 1,
